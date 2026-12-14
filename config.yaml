@@ -127,7 +127,7 @@ group_common:
       include-all: true,
       exclude-type: 'DIRECT',
       hidden: true,
-      icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Auto.png',
+      icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/Auto.svg',
     }
 
   group_common_load:
@@ -143,7 +143,7 @@ group_common:
       include-all: true,
       exclude-type: 'DIRECT',
       hidden: true,
-      icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Round_Robin.png',
+      icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/RoundRobin.svg',
     }
 
 # 通用代理策略组
@@ -196,7 +196,7 @@ proxy-groups:
     <<: *group_common_select
     proxies:
       ['香港', '日本', '新加坡', '美利坚', '低倍率节点', '高倍率节点', '其他节点', '自动选择', '手动选择', '负载均衡']
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Proxy.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/Proxy.svg'
 
   - name: '自动选择'
     <<: *group_common_auto
@@ -208,43 +208,42 @@ proxy-groups:
   - name: 'AI'
     <<: [*group_common_select, *proxies_default]
     default-selected: '美利坚'
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/AI.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/AI.svg'
 
   - name: 'Games'
     <<: [*group_common_select, *proxies_default]
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Game.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/Game.svg'
 
   - name: 'GitHub'
     <<: [*group_common_select, *proxies_default]
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/GitHub.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/GitHub.svg'
 
   - name: 'Google'
     <<: [*group_common_select, *proxies_default]
-    default-selected: '手动选择'
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Google_Search.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/Google.svg'
 
   - name: 'Microsoft'
     <<: [*group_common_select, *proxies_default]
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Microsoft.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/Microsoft.svg'
 
   - name: 'Telegram'
     <<: [*group_common_select, *proxies_default]
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Telegram.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/Telegram.svg'
 
   - name: 'X'
     <<: [*group_common_select, *proxies_default]
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/X.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/X(1).svg'
 
   - name: 'YouTube'
     <<: [*group_common_select, *proxies_default]
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/YouTube.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/YouTube.svg'
 
   # 地区策略组
   - name: '香港'
     <<: [*group_common_select, *HK_filter]
     include-all: true
     proxies: ['香港-自动选择', '香港-负载均衡']
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Hong_Kong.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/flag/Hong_Kong.svg'
   - name: '香港-自动选择'
     <<: [*group_common_auto, *HK_filter]
   - name: '香港-负载均衡'
@@ -254,7 +253,7 @@ proxy-groups:
     <<: [*group_common_select, *JP_filter]
     include-all: true
     proxies: ['日本-自动选择', '日本-负载均衡']
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Japan.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/flag/Japan.svg'
   - name: '日本-自动选择'
     <<: [*group_common_auto, *JP_filter]
   - name: '日本-负载均衡'
@@ -264,7 +263,7 @@ proxy-groups:
     <<: [*group_common_select, *SG_filter]
     include-all: true
     proxies: ['新加坡-自动选择', '新加坡-负载均衡']
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Singapore.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/flag/Singapore.svg'
   - name: '新加坡-自动选择'
     <<: [*group_common_auto, *SG_filter]
   - name: '新加坡-负载均衡'
@@ -274,7 +273,7 @@ proxy-groups:
     <<: [*group_common_select, *US_filter]
     include-all: true
     proxies: ['美利坚-自动选择', '美利坚-负载均衡']
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/United_States.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/flag/United_States.svg'
   - name: '美利坚-自动选择'
     <<: [*group_common_auto, *US_filter]
   - name: '美利坚-负载均衡'
@@ -284,7 +283,7 @@ proxy-groups:
     <<: [*group_common_select, *low_filter]
     include-all: true
     proxies: ['低倍率节点-自动选择', '低倍率节点-负载均衡']
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Available_1.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/LowRate(1).svg'
   - name: '低倍率节点-自动选择'
     <<: [*group_common_auto, *low_filter]
   - name: '低倍率节点-负载均衡'
@@ -294,7 +293,7 @@ proxy-groups:
     <<: [*group_common_select, *high_filter]
     include-all: true
     proxies: ['高倍率节点-自动选择', '高倍率节点-负载均衡']
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Airport.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/HighRate(1).svg'
   - name: '高倍率节点-自动选择'
     <<: [*group_common_auto, *high_filter]
   - name: '高倍率节点-负载均衡'
@@ -305,7 +304,7 @@ proxy-groups:
     include-all: true
     exclude-type: 'DIRECT'
     proxies: ['其他节点-自动选择', '其他节点-负载均衡']
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Server.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/Area.svg'
   - name: '其他节点-自动选择'
     <<: [*group_common_auto, *exclude_filter]
   - name: '其他节点-负载均衡'
@@ -316,23 +315,23 @@ proxy-groups:
     <<: *group_common_select
     include-all: true
     exclude-type: 'DIRECT'
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Static.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/Static.svg'
 
   - name: '本地直连'
     <<: *group_common_select
     proxies: ['IPv4-PREF', 'IPv6-PREF']
     url: 'https://connectivitycheck.platform.hicloud.com/generate_204'
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Direct.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/Direct.svg'
 
   - name: '广告拦截'
     <<: *group_common_select
     proxies: ['REJECT', 'PASS']
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/AdBlack.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/AdBlock.svg'
 
   - name: '漏网之鱼'
     <<: *group_common_select
     proxies: ['本地直连', '默认代理']
-    icon: 'https://cdn.jsdmirror.com/gh/Koolson/Qure@master/IconSet/Color/Puzzle.png'
+    icon: 'https://cdn.jsdmirror.com/gh/aaANDkk/Qure_Style_SVG@main/icon/svg/common/Puzzle.svg'
 
 # 规则集通用配置
 rule_providers_common:

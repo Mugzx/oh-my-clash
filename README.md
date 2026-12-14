@@ -74,6 +74,6 @@ https://cdn.jsdmirror.com/gh/Mugzx/oh-my-clash@main/config.yaml
 - [YiXuanZX/rules](https://github.com/YiXuanZX/rules)
 - [appshubcc/bett-rules](https://github.com/appshubcc/bett-rules)
 - [217heidai/adblockfilters](https://github.com/217heidai/adblockfilters)
-- [Koolson/Qure](https://github.com/Koolson/Qure)
+- [aaANDkk/Qure_Style_SVG](https://github.com/aaANDkk/Qure_Style_SVG)
 - [AIsouler/MyClash](https://github.com/AIsouler/MyClash)
 - [jsdmirror/JSDMirror](https://github.com/jsdmirror/JSDMirror)
